@@ -19,6 +19,7 @@ My main focus is Backend Development, with a growing interest in Data Science an
 
 <h2>TECHNICAL SKILLS</h2>
 
+
 <table>
   <tr>
     <th>Languages</th>
@@ -32,33 +33,21 @@ My main focus is Backend Development, with a growing interest in Data Science an
     <td align="center">
       <img src="https://skillicons.dev/icons?i=php,python,js,ts&theme=dark&perline=2" />
     </td>
-  </tr>
-  
-  <tr>
     <td align="center">
       <img src="https://skillicons.dev/icons?i=php,laravel&theme=dark&perline=2" />
     </td>
-  </tr>
-
-  <tr>
     <td align="center">
       <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind&theme=dark&perline=2" />
     </td>
-  </tr>
-
-  <tr>
     <td align="center">
       <img src="https://skillicons.dev/icons?i=mysql&theme=dark" />
       <br />
+      <strong>SQL / MySQL</strong>
     </td>
-  </tr>
-
- <tr>
     <td align="center">
       <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark&perline=2" />
     </td>
   </tr>
-  
 </table>
 
 
