@@ -1,10 +1,18 @@
+<h1 align="center">Ramatoulaye Daffé</h1>
+
+<h3 align="center">Software Engineering Student | Web Developer</h3>
 
 <p align="center">
-  <h1>Ramatoulaye Daffé</h1>
-  <h3>Software Engineering Student | Web Developer</h3>
-  <p>Backend Development • Data Science • Artificial Intelligence</p>
+  Backend Development • Data Science • Artificial Intelligence
 </p>
+
 ---
+
+## About Me
+
+Software Engineering student passionate about designing and developing useful digital solutions. I enjoy building web applications, working with databases and continuously improving my technical skills.
+
+My main focus is Backend Development, with a growing interest in Data Science and Artificial Intelligence.
 
 ## About Me
 
