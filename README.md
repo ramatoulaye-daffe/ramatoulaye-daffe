@@ -1,124 +1,85 @@
-# Ramatoulaye Daffé
 
-**Software Engineering Student | Web Developer | Backend Enthusiast**
+<p align="center">
+  <h1>Ramatoulaye Daffé</h1>
+  <h3>Software Engineering Student | Web Developer</h3>
+  <p>Backend Development • Data Science • Artificial Intelligence</p>
+</p>
+---
+
+## About Me
+
+Software Engineering student passionate about designing and developing useful digital solutions. I enjoy building web applications, working with databases and continuously improving my technical skills.
+
+My main focus is Backend Development, with a growing interest in Data Science and Artificial Intelligence.
 
 ---
 
-## ABOUT ME
+## Tech Stack
 
-I am a Software Engineering student interested in designing, developing and maintaining useful digital solutions.
-
-My main focus is Web Development, particularly Backend Development. I also have a growing interest in Data Science, Artificial Intelligence and data-driven technologies.
-
-I enjoy learning new technologies, solving problems and turning ideas into practical applications.
-
-**Currently focused on:**
-
-- Improving my Backend Development skills.
-- Building web applications and database-driven solutions.
-- Strengthening my Python and SQL knowledge.
-- Exploring Data Science and Artificial Intelligence.
-
----
-
-## TECHNICAL SKILLS
-
-### Programming Languages
-
-- PHP
-- JavaScript
-- Python
-
-### Web Development
-
-- HTML5
-- CSS3
-- Tailwind CSS
-- React
-- Next.js
-
-### Databases
-
-- MySQL
-- SQL
-
-### Tools & Development Environment
-
-- Git
-- GitHub
-- Visual Studio Code
-- XAMPP
-- phpMyAdmin
-
-### Areas of Interest
-
-- Backend Development
-- Software Engineering
-- Database Design
-- Data Science
-- Artificial Intelligence
+\<table>
+\<tr>
+\<th>Languages\</th>
+\<th>Backend & Frameworks\</th>
+\<th>Frontend\</th>
+\<th>Databases\</th>
+\<th>Tools\</th>
+\</tr>
+\<tr>
+\<td align="center">
+\<img src="[https://skillicons.dev/icons?i=php,python,js&perline=2](https://skillicons.dev/icons?i=php,python,js\&perline=2)" />
+\</td>
+\<td align="center">
+\<img src="[https://skillicons.dev/icons?i=php,nextjs&perline=2](https://skillicons.dev/icons?i=php,nextjs\&perline=2)" />
+\</td>
+\<td align="center">
+\<img src="[https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind&perline=2](https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind\&perline=2)" />
+\</td>
+\<td align="center">
+\<img src="[https://skillicons.dev/icons?i=mysql&perline=2](https://skillicons.dev/icons?i=mysql\&perline=2)" />
+\</td>
+\<td align="center">
+\<img src="[https://skillicons.dev/icons?i=git,github,vscode&perline=2](https://skillicons.dev/icons?i=git,github,vscode\&perline=2)" />
+\</td>
+\</tr>
+\</table>
 
 ---
 
-## SELECTED PROJECTS
+## Featured Projects
 
 ### SunuSchool
 
-A school management web application developed using PHP and MySQL.
-
-**Main features:**
-
-- Student management
-- Academic programs and course management
-- Grades and report cards
-- Attendance tracking
-- Academic statistics
-
-**Technologies:** PHP, MySQL, HTML, CSS, JavaScript.
+School management application built with PHP and MySQL.
 
 ### SunuShop Fashion
 
-An online fashion shopping application developed with JavaScript.
+Online fashion shopping application with JavaScript, featuring search, filtering, favorites and shopping cart.
 
-**Main features:**
-
-- Product catalog
-- Search and filtering
-- Shopping cart
-- Favorites
-- Pagination
-
-**Technologies:** JavaScript, HTML, CSS.
-
-[View repository](https://github.com/ramatoulaye-daffe/SunuShop-Fashion)
+[View Repository](https://github.com/ramatoulaye-daffe/SunuShop-Fashion)
 
 ### Personal Portfolio
 
-A personal portfolio designed to showcase my background, technical skills and development projects.
-
-**Technologies:** Next.js, React, JavaScript, Tailwind CSS.
+Personal portfolio developed with Next.js and React.
 
 ---
 
-## GITHUB STATISTICS
+## GitHub Statistics
 
 \<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=ramatoulaye-daffe&show_icons=true&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api?username=ramatoulaye-daffe\&show_icons=true\&theme=github_dark\&hide_border=true)" height="160" />
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=ramatoulaye-daffe&layout=compact&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=ramatoulaye-daffe\&layout=compact\&theme=github_dark\&hide_border=true)" height="160" />
+\<img src="[https://github-readme-stats.vercel.app/api?username=ramatoulaye-daffe&show_icons=true&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api?username=ramatoulaye-daffe\&show_icons=true\&theme=github_dark\&hide_border=true)" height="165"/>
+\<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=ramatoulaye-daffe&layout=compact&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=ramatoulaye-daffe\&layout=compact\&theme=github_dark\&hide_border=true)" height="165"/>
 \</p>
 
 ---
 
-## CONTACT
+## Contact
 
-**GitHub:** [ramatoulaye-daffe](https://github.com/ramatoulaye-daffe)
-
-**LinkedIn:** www\.linkedin.com/in/ramatoulaye-daffé-5472aa39a
-
-**Email:** ramatoulayedaffe0308\@gmail.com
+- **GitHub:** [ramatoulaye-daffe](https://github.com/ramatoulaye-daffe)
+- **LinkedIn:&#x20;**[http://www.linkedin.com/in/ramatoulaye-daff%C3%A9-5472aa39a](http://www.linkedin.com/in/ramatoulaye-daff%C3%A9-5472aa39a)
+- **Email:** ramatoulayedaffe0308\@gmail.com
 
 ---
 
 \<p align="center">
-&#x20; \<strong>Always learning. Always building. Always improving.\</strong>
+\<strong>Always learning. Always building. Always improving.\</strong>
 \</p>
