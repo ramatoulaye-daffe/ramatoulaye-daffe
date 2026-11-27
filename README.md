@@ -53,21 +53,51 @@ My main focus is Backend Development, with a growing interest in Data Science an
 
 ## Featured Projects
 
-### SunuSchool
+### 1. SunuSchool – School Management System
 
-School management application built with PHP and MySQL.
+A web-based school management application designed to simplify academic administration and student management.
 
-### SunuShop Fashion
+**Key Features:**
+- Student and department management
+- Course and grade management
+- Academic report generation
+- Attendance tracking
+- Dashboard with key statistics
 
-Online fashion shopping application with JavaScript, featuring search, filtering, favorites and shopping cart.
+**Technologies:** PHP, MySQL, HTML, CSS, JavaScript
+
+---
+
+### 2. SunuShop Fashion – E-commerce Website
+
+A fashion e-commerce application developed to provide a smooth and user-friendly online shopping experience.
+
+**Key Features:**
+- Product search and filtering
+- Shopping cart and favorites management
+- Product sorting and pagination
+- Responsive user interface
+
+**Technologies:** JavaScript, HTML, CSS
 
 [View Repository](https://github.com/ramatoulaye-daffe/SunuShop-Fashion)
 
-### Personal Portfolio
-
-Personal portfolio developed with Next.js and React.
-[View Repository]https://github.com/ramatoulaye-daffe/mon-portfolio)
 ---
+
+### 3. Personal Portfolio – Developer Portfolio
+
+A personal portfolio website showcasing my background, technical skills, services and development projects.
+
+**Key Features:**
+- Responsive design
+- Projects showcase
+- About and contact sections
+- Modern user interface
+
+**Technologies:** Next.js, React, Tailwind CSS
+
+[View Repository](https://github.com/ramatoulaye-daffe/mon-portfolio)
+
 
 ## Contact
 
