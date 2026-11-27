@@ -16,9 +16,8 @@ My main focus is Backend Development, with a growing interest in Data Science an
 
 ---
 
-## TECHNICAL SKILLS
 
-## TECHNICAL SKILLS
+<h2>TECHNICAL SKILLS</h2>
 
 <table>
   <tr>
@@ -51,13 +50,9 @@ My main focus is Backend Development, with a growing interest in Data Science an
     <td align="center">
       <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark&perline=2" />
     </td>
-
-    <td align="center">
-      <img src="https://skillicons.dev/icons?i=python&theme=dark" />
-    </td>
   </tr>
 </table>
----
+
 
 ## Featured Projects
 
