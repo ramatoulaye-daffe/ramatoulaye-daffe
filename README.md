@@ -18,29 +18,32 @@ My main focus is Backend Development, with a growing interest in Data Science an
 
 ## TECHNICAL SKILLS
 
-### Programming Languages
+### FRONTEND DEVELOPMENT
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=php,python,js" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind" />
 </p>
 
-### Frontend Development
+### BACKEND DEVELOPMENT
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind" />
+  <img src="https://skillicons.dev/icons?i=php,python" />
 </p>
 
-### Databases
+### DATABASES
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=mysql" />
 </p>
 
-### Tools
+### TOOLS
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=git,github,vscode" />
 </p>
+
+### Tools
+
 
 ---
 
