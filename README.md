@@ -14,42 +14,33 @@ Software Engineering student passionate about designing and developing useful di
 
 My main focus is Backend Development, with a growing interest in Data Science and Artificial Intelligence.
 
-## About Me
-
-Software Engineering student passionate about designing and developing useful digital solutions. I enjoy building web applications, working with databases and continuously improving my technical skills.
-
-My main focus is Backend Development, with a growing interest in Data Science and Artificial Intelligence.
-
 ---
 
-## Tech Stack
+## TECHNICAL SKILLS
 
-\<table>
-\<tr>
-\<th>Languages\</th>
-\<th>Backend & Frameworks\</th>
-\<th>Frontend\</th>
-\<th>Databases\</th>
-\<th>Tools\</th>
-\</tr>
-\<tr>
-\<td align="center">
-\<img src="[https://skillicons.dev/icons?i=php,python,js&perline=2](https://skillicons.dev/icons?i=php,python,js\&perline=2)" />
-\</td>
-\<td align="center">
-\<img src="[https://skillicons.dev/icons?i=php,nextjs&perline=2](https://skillicons.dev/icons?i=php,nextjs\&perline=2)" />
-\</td>
-\<td align="center">
-\<img src="[https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind&perline=2](https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind\&perline=2)" />
-\</td>
-\<td align="center">
-\<img src="[https://skillicons.dev/icons?i=mysql&perline=2](https://skillicons.dev/icons?i=mysql\&perline=2)" />
-\</td>
-\<td align="center">
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode&perline=2](https://skillicons.dev/icons?i=git,github,vscode\&perline=2)" />
-\</td>
-\</tr>
-\</table>
+### Programming Languages
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=php,python,js" />
+</p>
+
+### Frontend Development
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind" />
+</p>
+
+### Databases
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=mysql" />
+</p>
+
+### Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
+</p>
 
 ---
 
