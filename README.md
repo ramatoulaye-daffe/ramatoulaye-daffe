@@ -17,6 +17,51 @@ My main focus is Backend Development, with a growing interest in Data Science an
 ---
 
 
+<h2>TECHNICAL SKILLS</h2>
+
+<table>
+  <tr>
+    <th>Languages</th>
+    <th>Backend</th>
+    <th>Frontend</th>
+    <th>Databases</th>
+    <th>Tools</th>
+  </tr>
+
+  <tr>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=php,python,js,ts&theme=dark&perline=2" />
+    </td>
+  </tr>
+  
+  <tr>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=php,laravel&theme=dark&perline=2" />
+    </td>
+  </tr>
+
+  <tr>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind&theme=dark&perline=2" />
+    </td>
+  </tr>
+
+  <tr>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=mysql&theme=dark" />
+      <br />
+    </td>
+  </tr>
+
+ <tr>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark&perline=2" />
+    </td>
+  </tr>
+  
+</table>
+
+
 ## Featured Projects
 
 ### SunuSchool
@@ -32,7 +77,7 @@ Online fashion shopping application with JavaScript, featuring search, filtering
 ### Personal Portfolio
 
 Personal portfolio developed with Next.js and React.
-[View Repository] (https://mon-portfolio-xi-sage.vercel.app/)
+[View Repository]https://github.com/ramatoulaye-daffe/mon-portfolio)
 ---
 
 ## Contact
