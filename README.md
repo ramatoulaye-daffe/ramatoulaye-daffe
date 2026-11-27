@@ -18,33 +18,46 @@ My main focus is Backend Development, with a growing interest in Data Science an
 
 ## TECHNICAL SKILLS
 
-### FRONTEND DEVELOPMENT
+## Tech Stack
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind" />
-</p>
+<table>
+  <tr>
+    <th>Languages</th>
+    <th>Backend</th>
+    <th>Frontend</th>
+    <th>Databases</th>
+    <th>Tools</th>
+    <th>Data & AI</th>
+  </tr>
 
-### BACKEND DEVELOPMENT
+  <tr>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=php,python,js,ts" />
+    </td>
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=php,python" />
-</p>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=php,laravel" />
+    </td>
 
-### DATABASES
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind" />
+    </td>
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=mysql" />
-</p>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=mysql" />
+      <br />
+      SQL
+    </td>
 
-### TOOLS
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=git,github,vscode" />
+    </td>
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
-</p>
-
-### Tools
-
-
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=python" />
+    </td>
+  </tr>
+</table>
 ---
 
 ## Featured Projects
@@ -65,15 +78,6 @@ Personal portfolio developed with Next.js and React.
 
 ---
 
-## GitHub Statistics
-
-\<p align="center">
-\<img src="[https://github-readme-stats.vercel.app/api?username=ramatoulaye-daffe&show_icons=true&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api?username=ramatoulaye-daffe\&show_icons=true\&theme=github_dark\&hide_border=true)" height="165"/>
-\<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=ramatoulaye-daffe&layout=compact&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=ramatoulaye-daffe\&layout=compact\&theme=github_dark\&hide_border=true)" height="165"/>
-\</p>
-
----
-
 ## Contact
 
 - **GitHub:** [ramatoulaye-daffe](https://github.com/ramatoulaye-daffe)
@@ -82,6 +86,6 @@ Personal portfolio developed with Next.js and React.
 
 ---
 
-\<p align="center">
-\<strong>Always learning. Always building. Always improving.\</strong>
-\</p>
+<p align="center">
+<strong>Always learning. Always building. Always improving.</strong>
+</p>
