@@ -18,7 +18,7 @@ My main focus is Backend Development, with a growing interest in Data Science an
 
 ## TECHNICAL SKILLS
 
-## Tech Stack
+## TECHNICAL SKILLS
 
 <table>
   <tr>
@@ -27,34 +27,33 @@ My main focus is Backend Development, with a growing interest in Data Science an
     <th>Frontend</th>
     <th>Databases</th>
     <th>Tools</th>
-    <th>Data & AI</th>
   </tr>
 
   <tr>
     <td align="center">
-      <img src="https://skillicons.dev/icons?i=php,python,js,ts" />
+      <img src="https://skillicons.dev/icons?i=php,python,js,ts&theme=dark&perline=2" />
     </td>
 
     <td align="center">
-      <img src="https://skillicons.dev/icons?i=php,laravel" />
+      <img src="https://skillicons.dev/icons?i=php,laravel&theme=dark&perline=2" />
     </td>
 
     <td align="center">
-      <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind" />
+      <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind&theme=dark&perline=2" />
     </td>
 
     <td align="center">
-      <img src="https://skillicons.dev/icons?i=mysql" />
+      <img src="https://skillicons.dev/icons?i=mysql&theme=dark" />
       <br />
-      SQL
+      <strong>SQL / MySQL</strong>
     </td>
 
     <td align="center">
-      <img src="https://skillicons.dev/icons?i=git,github,vscode" />
+      <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark&perline=2" />
     </td>
 
     <td align="center">
-      <img src="https://skillicons.dev/icons?i=python" />
+      <img src="https://skillicons.dev/icons?i=python&theme=dark" />
     </td>
   </tr>
 </table>
