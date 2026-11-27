@@ -1,120 +1,124 @@
-# 👋 Hi there, I'm Ramatoulaye Daffé!
+# Ramatoulaye Daffé
 
-### 🎓 Software Engineering Student | 💻 Web Developer
-
-<p align="center">
-  <i>Dream • Code • Innovate 🚀</i>
-</p>
+**Software Engineering Student | Web Developer | Backend Enthusiast**
 
 ---
 
-## 👩‍💻 About Me
+## ABOUT ME
 
-I'm a Software Engineering student passionate about building useful and innovative digital solutions.
+I am a Software Engineering student interested in designing, developing and maintaining useful digital solutions.
 
-- 🎓 Currently pursuing a degree in Software Engineering.
-- 💻 Interested in Backend Development and Web Development.
-- 🐍 Improving my skills in Python, PHP and SQL.
-- 🤖 Passionate about Data Science and Artificial Intelligence.
-- 🌱 Always eager to learn, grow and take on new challenges.
-- 🎯 Aspiring to become a skilled software developer and contribute to innovative projects.
+My main focus is Web Development, particularly Backend Development. I also have a growing interest in Data Science, Artificial Intelligence and data-driven technologies.
 
----
+I enjoy learning new technologies, solving problems and turning ideas into practical applications.
 
-## 🛠️ Tech Stack
+**Currently focused on:**
 
-**Languages & Backend**
-
-<p>
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-</p>
-
-**Frontend & Frameworks**
-
-<p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
-</p>
-
-**Tools & Technologies**
-
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-</p>
+- Improving my Backend Development skills.
+- Building web applications and database-driven solutions.
+- Strengthening my Python and SQL knowledge.
+- Exploring Data Science and Artificial Intelligence.
 
 ---
 
-## 🚀 Featured Projects
+## TECHNICAL SKILLS
 
-### 🏫 SunuSchool
+### Programming Languages
 
-A school management application developed with PHP and MySQL.
+- PHP
+- JavaScript
+- Python
 
-**Key Features:**
+### Web Development
+
+- HTML5
+- CSS3
+- Tailwind CSS
+- React
+- Next.js
+
+### Databases
+
+- MySQL
+- SQL
+
+### Tools & Development Environment
+
+- Git
+- GitHub
+- Visual Studio Code
+- XAMPP
+- phpMyAdmin
+
+### Areas of Interest
+
+- Backend Development
+- Software Engineering
+- Database Design
+- Data Science
+- Artificial Intelligence
+
+---
+
+## SELECTED PROJECTS
+
+### SunuSchool
+
+A school management web application developed using PHP and MySQL.
+
+**Main features:**
+
 - Student management
-- Courses and academic records
+- Academic programs and course management
 - Grades and report cards
-- Attendance management
+- Attendance tracking
+- Academic statistics
 
-### 🛍️ SunuShop Fashion
+**Technologies:** PHP, MySQL, HTML, CSS, JavaScript.
 
-An online fashion shopping application built with JavaScript.
+### SunuShop Fashion
 
-**Key Features:**
-- Product search and filtering
+An online fashion shopping application developed with JavaScript.
+
+**Main features:**
+
+- Product catalog
+- Search and filtering
 - Shopping cart
-- Favorites management
+- Favorites
 - Pagination
 
-🔗 [View Repository](https://github.com/ramatoulaye-daffe/SunuShop-Fashion)
+**Technologies:** JavaScript, HTML, CSS.
 
-### 💼 Personal Portfolio
+[View repository](https://github.com/ramatoulaye-daffe/SunuShop-Fashion)
 
-A personal portfolio built with Next.js and React to showcase my skills and projects.
+### Personal Portfolio
 
----
+A personal portfolio designed to showcase my background, technical skills and development projects.
 
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ramatoulaye-daffe&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ramatoulaye-daffe&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" height="165" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=ramatoulaye-daffe&theme=tokyonight&hide_border=true&background=0D1117" width="65%" />
-</p>
+**Technologies:** Next.js, React, JavaScript, Tailwind CSS.
 
 ---
 
-## 📫 Let's Connect!
+## GITHUB STATISTICS
 
-<p align="center">
-  <a href="https://github.com/ramatoulaye-daffe">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="YOUR_LINKEDIN_URL">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:YOUR_EMAIL">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
+\<p align="center">
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=ramatoulaye-daffe&show_icons=true&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api?username=ramatoulaye-daffe\&show_icons=true\&theme=github_dark\&hide_border=true)" height="160" />
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=ramatoulaye-daffe&layout=compact&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=ramatoulaye-daffe\&layout=compact\&theme=github_dark\&hide_border=true)" height="160" />
+\</p>
 
 ---
 
-<p align="center">
-  <i>"Dream Big. Code Better. Build the Future."</i> ✨
-</p>
+## CONTACT
 
-<p align="center">
-  ⭐ Thanks for visiting my profile!
-</p>
+**GitHub:** [ramatoulaye-daffe](https://github.com/ramatoulaye-daffe)
+
+**LinkedIn:** www\.linkedin.com/in/ramatoulaye-daffé-5472aa39a
+
+**Email:** ramatoulayedaffe0308\@gmail.com
+
+---
+
+\<p align="center">
+&#x20; \<strong>Always learning. Always building. Always improving.\</strong>
+\</p>
