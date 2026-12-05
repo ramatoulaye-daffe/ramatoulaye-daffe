@@ -3,7 +3,7 @@
 <h3 align="center">Software Engineering Student | Web Developer</h3>
 
 <p align="center">
-  Full-Strack Development • Data Science • Artificial Intelligence
+  Full-stack Development • Data Science • Artificial Intelligence
 </p>
 
 ---
@@ -12,7 +12,7 @@
 
 Software Engineering student passionate about designing and developing useful digital solutions. I enjoy building web applications, working with databases and continuously improving my technical skills.
 
-My main focus is Full-Strack Development, with a growing interest in Data Science and Artificial Intelligence.
+My main focus is full-stack Development, with a growing interest in Data Science and Artificial Intelligence.
 
 ---
 
